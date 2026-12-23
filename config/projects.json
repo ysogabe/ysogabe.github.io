@@ -64,7 +64,7 @@
       "title": "Miharashi Panel",
       "category": "暮らしと見守り",
       "subtitle": "手元の小さな画面から、モニターを操作する。",
-      "description": "Miharashiの画面切り替えや消灯を手元から操作するAndroidアプリ。使わないときは、静かな時計になります。",
+      "description": "Miharashiの画面切り替えや消灯を手元から操作するAndroidアプリ。声で話しかけて会話する画面もあり、使わないときは静かな時計になります。",
       "icon": "🎛️",
       "image": "https://raw.githubusercontent.com/ysogabe/miharashi-panel/main/site/images/panel-v020.png",
       "site": "https://ysogabe.github.io/miharashi-panel/",
@@ -77,6 +77,7 @@
         "画面をボタンやメニューから切り替える",
         "表示を固定・巡回を再開する",
         "モニターを消灯・点灯する",
+        "声で話しかけて会話する画面を備える",
         "使わないときは低輝度の時計になる"
       ],
       "story": "いつも動いているMiharashiを、必要なときに手元から扱えるように。専用の小さな操作盤をつくるプロジェクトです。"
